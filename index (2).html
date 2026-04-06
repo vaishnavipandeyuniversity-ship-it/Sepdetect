@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Project</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&family=DM+Sans:ital,wght@0,300;0,400;1,300&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ===== HEADER ===== -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo">MyProject</a>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-primary" id="ctaBtn">Get Started</button>
+      </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-badge">✦ Welcome</div>
+        <h1 class="hero-title">Build Something<br /><span class="accent">Remarkable.</span></h1>
+        <p class="hero-sub">
+          A clean, minimal starter template with separate HTML, CSS &amp; JS files —
+          ready for your next big idea.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary">Start Building</button>
+          <button class="btn btn-outline">Learn More</button>
+        </div>
+      </div>
+      <div class="hero-blob" aria-hidden="true"></div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">What's Included</h2>
+        <div class="cards">
+          <div class="card" data-animate>
+            <div class="card-icon">⚡</div>
+            <h3>HTML5</h3>
+            <p>Semantic, accessible markup structured for modern browsers.</p>
+          </div>
+          <div class="card" data-animate>
+            <div class="card-icon">🎨</div>
+            <h3>CSS3</h3>
+            <p>Custom properties, flexbox, grid, and smooth animations.</p>
+          </div>
+          <div class="card" data-animate>
+            <div class="card-icon">🚀</div>
+            <h3>JavaScript</h3>
+            <p>Vanilla ES6+ — no frameworks, no dependencies, just clean JS.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h2 class="section-title">About This Template</h2>
+          <p>
+            This starter template is intentionally lightweight. Every file has a
+            clear purpose: <code>index.html</code> for structure,
+            <code>style.css</code> for visual design, and
+            <code>script.js</code> for interactivity.
+          </p>
+          <p>
+            No build tools, no bundlers — just open the HTML file in a browser
+            and start editing.
+          </p>
+        </div>
+        <div class="about-visual" aria-hidden="true">
+          <div class="file-stack">
+            <div class="file-chip html">index.html</div>
+            <div class="file-chip css">style.css</div>
+            <div class="file-chip js">script.js</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <h2 class="section-title">Get In Touch</h2>
+        <p>Have a question or want to collaborate? Drop a message.</p>
+        <div class="contact-form">
+          <input type="text" id="nameInput" placeholder="Your name" />
+          <input type="email" id="emailInput" placeholder="Your email" />
+          <textarea id="messageInput" placeholder="Your message" rows="4"></textarea>
+          <button class="btn btn-primary" id="sendBtn">Send Message</button>
+          <p class="form-feedback" id="formFeedback"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span class="logo">MyProject</span>
+        <p>&copy; <span id="year"></span> — Built with HTML, CSS &amp; JS</p>
+      </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
